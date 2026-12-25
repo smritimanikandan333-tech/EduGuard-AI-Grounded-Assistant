@@ -1,0 +1,24 @@
+
+EDUCATIONAL KNOWLEDGE BASE
+
+1. Python:
+Python is a high-level programming language.
+It is used in Artificial Intelligence, Machine Learning,
+Data Science and Automation.
+
+2. Machine Learning:
+Machine Learning is a branch of AI.
+It allows computers to learn patterns from data
+and make predictions without being explicitly programmed.
+
+3. Artificial Intelligence:
+Artificial Intelligence enables machines to perform
+tasks that normally require human intelligence.
+
+4. Data Science:
+Data Science involves collecting, cleaning, analyzing
+and interpreting data to extract useful insights.
+
+5. SQL:
+SQL stands for Structured Query Language.
+It is used to store, retrieve and manage data in databases.
